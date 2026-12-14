@@ -110,6 +110,8 @@ Stickers, same six scenes:
 
 More captions: `pack/CAPTIONS.md`.
 
+Also on GIPHY: https://giphy.com/channel/404nyan
+
 ## License
 
 Two licenses. One for code. One for the cat.
